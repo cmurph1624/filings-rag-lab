@@ -1,6 +1,8 @@
 # Filings RAG Lab — conventions
 
-Design, phases and decisions live in the vault: `~/TheBrainOfChris/10 Projects/Filings RAG Lab/Context.md`.
+**Status: parked 2026-12-01.** No active development, but the AWS deployment and eval suite are live and in use — keep them working. The vault notes moved to `40 Archive/`.
+
+Design, phases and decisions live in the vault: `~/TheBrainOfChris/40 Archive/Filings RAG Lab/Context.md`.
 Read it before changing architecture. Retrieval is the focus; the harness makes it measurable.
 
 ## Setup
